@@ -1,4 +1,4 @@
-module test-math-cpp (test)
+module math-cpp.test (test)
 
 import math.test (test)
 import math-cpp
